@@ -22,3 +22,14 @@
 - ami jó: több állat megadása, ismétlődő események
 - amit hiányolok, nem jó: etetés lekövetés, nicns elég kategória esemény felvételére, UI nagyon kezdetleges, semmilyen
 - lehetőség család létrehozására: NEM
+
+# Vizuális referenciák:
+### Calendars 5 (iOS)
+- ami jó: napi, heti, havi nézetek
+- ami nem jó: nincs checklist
+### BusyCal (iOS)
+- ami jó: napi, heti, havi nézetek, van napi checklist
+- ami nem jó: UI kezdetleges, unalmas, nem feltétlenül előnyös layout
+### Timepage (iOS)
+- ami jó: napi layout
+- ami nem jó: nincs checklist, de könnyen beilleszthető
