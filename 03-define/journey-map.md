@@ -1,0 +1,1 @@
+Journey map. Az ötsoros táblázat FigJamben a perszónád mai fő feladatáról. Exportáld: 03-define/img/journey-map.png; a legrosszabb szakaszt a journey-map.md fájlban nevezd meg.

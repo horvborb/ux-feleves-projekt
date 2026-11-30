@@ -20,7 +20,7 @@
 - lehetőség család létrehozására: IGEN
 ###  Pet Calendar / Multi-Pet Health
 - ami jó: több állat megadása, ismétlődő események
-- amit hiányolok, nem jó: etetés lekövetés, nicns elég kategória esemény felvételére, UI nagyon kezdetleges, semmilyen
+- amit hiányolok, nem jó: etetés lekövetés, nincs elég kategória esemény felvételére, UI nagyon kezdetleges, semmilyen
 - lehetőség család létrehozására: NEM
 
 # Vizuális referenciák:

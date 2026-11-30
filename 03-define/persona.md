@@ -1,0 +1,1 @@
+ név és helyzet, cél a saját szavaival, három viselkedés, három frusztráció, környezet, két idézet P-kódokkal.
