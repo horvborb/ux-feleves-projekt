@@ -1,4 +1,4 @@
-A fő feladat, amelyet teszteltem: állíts be egy naponta ismétlődő etetés emlékeztető checklist elemet
+A fő feladat, amelyet teszteltem: állíts be egy naponta ismétlődő etetés emlékeztető checklist elemet<br>
 Eszköz és szélesség: Samsung 360px
 
 |                   | A: Pet Care Tracker - Dog Cat App                                    | B: DogNote - Pet Journal                                             | C: PetNoter: Pet Health Tracker                                                |
