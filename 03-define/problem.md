@@ -3,8 +3,8 @@ Lajos számára kell egy mód arra, hogy gyorsan és pontosan meg tudja nézni, 
 Ma [kerülőút], de ez nem működik, amikor [helyzet].
 
 ## How Might We
-Gyorsaság: Hogyan tudnánk elérni, hogy Lajos pár másodperc alatt meg tudja nézni, hogy ettek-e már, időhúzás nélkül?
-**bold text**Bizalom: Hogyan tudnánk elérni, hogy Lajos biztos legyen abban, hogy a gyógyszert már megkapták/még nem kapták meg, duplázódástól, elmaradástól való félelem nélkül?**bold text**
-Együttműködés: Hogyan tudnánk elérni, hogy Lajos a családjával egyenlő arányban ossza meg ezt a feladatot, túlterheltség nélkül?
-Időzítés: Hogyan tudnánk elérni, hogy Lajos nagyjából egy időben egyenek, és ne tolódjon a gyógyszerezés se, telefonálgatás, kérdezőtszködés nélkül?
-Helyszín: Hogyan tudnánk elérni, hogy Lajos hazafele a buszon is rá tudjon pillantani a státuszra, telefonálgatás, kérdezőtszködés nélkül?
+Gyorsaság: Hogyan tudnánk elérni, hogy Lajos pár másodperc alatt meg tudja nézni, hogy ettek-e már, időhúzás nélkül?<br>
+**Bizalom: Hogyan tudnánk elérni, hogy Lajos biztos legyen abban, hogy a gyógyszert már megkapták/még nem kapták meg, duplázódástól, elmaradástól való félelem nélkül?**<br>
+Együttműködés: Hogyan tudnánk elérni, hogy Lajos a családjával egyenlő arányban ossza meg ezt a feladatot, túlterheltség nélkül?<br>
+Időzítés: Hogyan tudnánk elérni, hogy Lajos nagyjából egy időben egyenek, és ne tolódjon a gyógyszerezés se, telefonálgatás, kérdezőtszködés nélkül?<br>
+Helyszín: Hogyan tudnánk elérni, hogy Lajos hazafele a buszon is rá tudjon pillantani a státuszra, telefonálgatás, kérdezőtszködés nélkül?<br>
