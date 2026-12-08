@@ -2,8 +2,8 @@
 
 - Hallgató: Horváth Borbála
 - Platform: Android
-- Figma tervfájl: https://www.figma.com/board/QUg9kAhmuqXm5ESqMX3QCI/Kis%C3%A1llatNapt%C3%A1r?node-id=0-1&t=gifMNtbYe9lhzLlI-1
-- FigJam kutatási tábla:
+- Figma tervfájl: https://www.figma.com/design/wPumG4OfGWKtdxXRSsd0sp/ux-project-horvathborbala?t=uW3JjrsH9Tg2WpEb-1
+- FigJam kutatási tábla: https://www.figma.com/board/B2yCxd9OECA3tUiCAHlRL3/ux-research-horvathborbala?t=uW3JjrsH9Tg2WpEb-1
 - Prototípus:
 
 ## Az ötlet egy mondatban
