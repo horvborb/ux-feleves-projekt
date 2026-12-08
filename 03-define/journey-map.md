@@ -1,1 +1,2 @@
-Journey map. Az ötsoros táblázat FigJamben a perszónád mai fő feladatáról. Exportáld: 03-define/img/journey-map.png; a legrosszabb szakaszt a journey-map.md fájlban nevezd meg.
+## A legrosszabb szakasz
+A legrosszabb szakasz az ellenőrzés. Ki kell derítenie, hogy kaptak-e az állatok enni, ha nem, akkor melyik állat éppen mit eszik, van-e diétáztatva, gyógyszert beadták-e, hüllőknél frusztráló, hogy nem mindig emlékszik pontosan, hogy hány napja evett.
