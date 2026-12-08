@@ -1,7 +1,10 @@
-Dóri számára kell egy mód arra, hogy tudja, melyik közeli terem szabad valóban most,
-mert az órarend adatai korábban már tévesnek bizonyultak.
-Ma odasétál a teremhez, hogy megnézze, de ez nem működik, ha rövid a lyukasóra,
-vagy ha a terem egy másik épületben van.
+## Problémamegfogalmazás
+Lajos számára kell egy mód arra, hogy gyorsan és pontosan meg tudja nézni, kaptak-e már enni az állatok, diétázik-e valamelyik, vagy kell-e gyógyszerezni, mert a hosszadalmas kérdezőtszködés, keresgélés követekztében duplázódhat, vagy elmaradhat.
+Ma [kerülőút], de ez nem működik, amikor [helyzet].
 
-Amelyikre tervezek: Hogyan tudnánk elérni, hogy Dóri megbízzon egy terem állapotában
-anélkül, hogy előbb odasétálna?
+## How Might We
+Gyorsaság: Hogyan tudnánk elérni, hogy Lajos pár másodperc alatt meg tudja nézni, hogy ettek-e már, időhúzás nélkül?
+**bold text**Bizalom: Hogyan tudnánk elérni, hogy Lajos biztos legyen abban, hogy a gyógyszert már megkapták/még nem kapták meg, duplázódástól, elmaradástól való félelem nélkül?**bold text**
+Együttműködés: Hogyan tudnánk elérni, hogy Lajos a családjával egyenlő arányban ossza meg ezt a feladatot, túlterheltség nélkül?
+Időzítés: Hogyan tudnánk elérni, hogy Lajos nagyjából egy időben egyenek, és ne tolódjon a gyógyszerezés se, telefonálgatás, kérdezőtszködés nélkül?
+Helyszín: Hogyan tudnánk elérni, hogy Lajos hazafele a buszon is rá tudjon pillantani a státuszra, telefonálgatás, kérdezőtszködés nélkül?
