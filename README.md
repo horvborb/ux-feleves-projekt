@@ -18,4 +18,4 @@ A KisállatNaptár segít többállatos családoknak, hogy számontartsák az et
 - [ ] 6. lépés · Prototípus, teszt, esettanulmány (határidő: záró bemutató)
 
 ## AI-használat (a teljes projekt)
-Nem használtam.
+Research segítség
