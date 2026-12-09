@@ -8,7 +8,7 @@ Kevesebb idő alatt, hatékonyabban menjen az etetés, és ne maradjanak el a ha
 - Etetés előtt körbekérdezi családját, hogy ők etettek-e már, élőben vagy telefonon.
 - Gyógyszerezést naptáras emlékeztetővel rögzítik
 - Sokszor egy emberre hárul a feladat
-
+ 
 ## Frusztrációk
 - A kérdezősködés nagyon időigényes
 - A ritkábban ismétlődő etetés, havi gyógyszerezés gyakran tolódik
