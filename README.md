@@ -2,7 +2,7 @@
 
 - Hallgató: Horváth Borbála
 - Platform: Android
-- Figma tervfájl: https://www.figma.com/design/wPumG4OfGWKtdxXRSsd0sp/ux-project-horvathborbala?t=uW3JjrsH9Tg2WpEb-1
+- Figma tervfájl: https://www.figma.com/design/DZnJaPySJ3XmRPd5N120OO/feleves-projekt?t=IgS1B0h4PdWsEvHp-1
 - FigJam kutatási tábla: https://www.figma.com/board/B2yCxd9OECA3tUiCAHlRL3/ux-research-horvathborbala?t=uW3JjrsH9Tg2WpEb-1
 - Prototípus:
 
